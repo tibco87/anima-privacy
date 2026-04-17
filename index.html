@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="theme-color" content="#F5F0E8">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <title>Anima — Zásady ochrany súkromia</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}
+        html{font-size:16px;-webkit-text-size-adjust:100%}
+        body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;background:#F5F0E8;color:#2C2420;line-height:1.7;padding:16px;min-height:100vh;overflow-x:hidden;word-wrap:break-word;overflow-wrap:break-word}
+        .container{max-width:700px;width:100%;margin:0 auto;background:#FFF;border-radius:16px;padding:32px 24px;border:1px solid #E8E0D5}
+        h1{font-family:Georgia,'Times New Roman',serif;color:#5C3A2E;font-size:clamp(22px,5vw,28px);margin-bottom:8px;line-height:1.3}
+        .subtitle{color:#8B6F5E;font-size:clamp(12px,3vw,14px);margin-bottom:28px}
+        h2{font-family:Georgia,'Times New Roman',serif;color:#5C3A2E;font-size:clamp(17px,4vw,20px);margin-top:28px;margin-bottom:12px;line-height:1.35}
+        p{margin-bottom:14px;font-size:clamp(14px,3.5vw,15px)}
+        ul{margin-bottom:14px;padding-left:20px}
+        li{margin-bottom:10px;font-size:clamp(14px,3.5vw,15px);line-height:1.6}
+        strong{color:#5C3A2E}
+        .highlight{background:#F0E6D6;border-radius:12px;padding:16px;margin:20px 0}
+        .highlight p{margin-bottom:0}
+        .contact{margin-top:28px;padding-top:20px;border-top:1px solid #E8E0D5;color:#8B6F5E;font-size:clamp(12px,3vw,14px)}
+        .contact p{margin-bottom:6px}
+        .lang-switch{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap}
+        .lang-switch a{padding:10px 16px;border-radius:10px;text-decoration:none;font-size:14px;font-weight:600;border:1px solid #E8E0D5;color:#5C3A2E;background:#FFF;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;min-height:44px;display:flex;align-items:center;justify-content:center;transition:background .2s,color .2s;user-select:none}
+        .lang-switch a:hover{background:#F0E6D6}
+        .lang-switch a.active{background:#5C3A2E;color:#F5F0E8;border-color:#5C3A2E}
+        .section{display:none}.section.active{display:block}
+        @media(max-width:374px){body{padding:10px}.container{padding:20px 16px;border-radius:12px}.lang-switch{gap:6px}.lang-switch a{padding:8px 12px;font-size:13px;min-height:40px}.highlight{padding:14px}ul{padding-left:16px}}
+        @media(min-width:375px) and (max-width:767px){body{padding:14px}.container{padding:28px 20px}}
+        @media(min-width:768px) and (max-width:1023px){body{padding:24px}.container{padding:40px 36px}.lang-switch a{padding:12px 20px;font-size:15px}}
+        @media(min-width:1024px){body{padding:40px}.container{padding:48px 40px;border-radius:20px}.lang-switch a{padding:12px 24px;font-size:15px}h2{margin-top:36px}}
+        @media(max-height:500px) and (orientation:landscape){body{padding:10px}.container{padding:20px 16px}h1{font-size:22px}h2{font-size:17px;margin-top:20px}}
+        @media(prefers-color-scheme:dark){body{background:#1C1612}.container{background:#2C2420;border-color:#3D332C}h1,h2,strong{color:#D4B896}p,li{color:#E8E0D5}.subtitle,.contact{color:#A89888}.highlight{background:#362C24}.lang-switch a{background:#2C2420;border-color:#3D332C;color:#D4B896}.lang-switch a:hover{background:#362C24}.lang-switch a.active{background:#D4B896;color:#1C1612;border-color:#D4B896}.contact{border-top-color:#3D332C}}
+        @media print{body{background:#fff;padding:0}.container{border:none;padding:0;box-shadow:none;max-width:100%}.lang-switch{display:none}.section{display:block!important;page-break-before:always}.section:first-of-type{page-break-before:avoid}}
+        @media(prefers-reduced-motion:reduce){.lang-switch a{transition:none}}
+        @media(forced-colors:active){.highlight{border:2px solid}.lang-switch a{border:2px solid}}
+    </style>
+</head>
+<body>
+<div class="container">
+<div class="lang-switch" role="tablist" aria-label="Language selection">
+<a href="#" role="tab" aria-selected="true" class="active" onclick="showLang('sk');return false">Slovensky</a>
+<a href="#" role="tab" aria-selected="false" onclick="showLang('cs');return false">Česky</a>
+<a href="#" role="tab" aria-selected="false" onclick="showLang('pl');return false">Polski</a>
+<a href="#" role="tab" aria-selected="false" onclick="showLang('en');return false">English</a>
+</div>
+<div id="sk" class="section active" role="tabpanel" lang="sk">
+<h1>Zásady ochrany súkromia</h1>
+<p class="subtitle">Aplikácia Anima — Posledná aktualizácia: apríl 2026</p>
+<div class="highlight"><p><strong>Anima nie je kňaz a nemôže udeliť žiadne sviatosti.</strong> Je to pomocník na ceste viery. Vaše dáta nikdy nepredávame, nezdieľame s tretími stranami na marketingové účely a nepoužívame na trénovanie AI modelov.</p></div>
+<h2>1. Kto sme</h2><p>Anima je mobilná aplikácia prevádzkovaná ako nezávislý projekt. Kontaktný email: anima.app.support@gmail.com</p>
+<h2>2. Aké dáta zbierame</h2><ul><li><strong>Profilové údaje:</strong> meno, jazyk, stav viery, vybrané cnosti — zadávate pri registrácii</li><li><strong>Konverzácie:</strong> textové a hlasové správy s AI sprievodcom — ukladáme pre kontinuitu rozhovorov</li><li><strong>AI pamäť:</strong> sumarizácia vašich konverzácií — aby si AI pamätal váš príbeh</li><li><strong>Spytovanie svedomia:</strong> poznámky z prípravy na spoveď — automaticky sa mažú po 48 hodinách alebo ihneď na vaše požiadanie</li><li><strong>Večerný examen:</strong> vaše denné reflexie</li><li><strong>Technické údaje:</strong> jazyk zariadenia, časové pásmo — pre správne fungovanie aplikácie</li></ul>
+<h2>3. Náboženské dáta (GDPR článok 9)</h2><div class="highlight"><p>Vaše náboženské presvedčenie a duchovné záznamy patria medzi <strong>špeciálne kategórie osobných údajov</strong> podľa GDPR. Spracúvame ich výlučne na základe vášho <strong>výslovného súhlasu</strong>, ktorý udeľujete pri registrácii. Súhlas môžete kedykoľvek odvolať vymazaním účtu.</p></div>
+<h2>4. Ako dáta používame</h2><ul><li>Na poskytovanie personalizovaného duchovného sprevádzania</li><li>Na generovanie denných čítaní a reflexií</li><li>Na sledovanie vašej duchovnej cesty (cnosti, examen)</li><li><strong>NIKDY</strong> na trénovanie AI modelov</li><li><strong>NIKDY</strong> na reklamu alebo marketing tretích strán</li><li><strong>NIKDY</strong> nepredávame vaše dáta</li></ul>
+<h2>5. Služby tretích strán</h2><ul><li><strong>Supabase</strong> (databáza) — EU región, šifrované úložisko</li><li><strong>OpenRouter / Anthropic Claude</strong> (AI konverzácia) — vaše správy sa spracúvajú na generovanie odpovedí, nie na trénovanie</li><li><strong>OpenAI Whisper</strong> (prevod hlasu na text) — audio sa spracuje a nezachováva</li><li><strong>ElevenLabs</strong> (prevod textu na hlas) — text sa spracuje a nezachováva</li><li><strong>Google / Apple</strong> (prihlásenie) — len autentifikácia</li><li><strong>RevenueCat</strong> (platby) — spracovanie predplatného</li></ul>
+<h2>6. Uchovávanie dát</h2><ul><li>Profil a konverzácie: kým máte aktívny účet</li><li>Poznámky zo spovede: maximálne 48 hodín, potom automaticky vymazané</li><li>Po vymazaní účtu: všetky dáta sa odstránia do 30 dní vrátane zálohovacích systémov</li></ul>
+<h2>7. Vaše práva (GDPR)</h2><p>Máte právo na:</p><ul><li><strong>Prístup</strong> — export všetkých vašich dát (JSON) priamo v aplikácii</li><li><strong>Opravu</strong> — úprava profilu v nastaveniach</li><li><strong>Výmaz</strong> — kompletné vymazanie účtu a všetkých dát v nastaveniach</li><li><strong>Prenosnosť</strong> — export dát vo formáte JSON</li><li><strong>Odvolanie súhlasu</strong> — kedykoľvek vymazaním účtu</li></ul>
+<h2>8. Bezpečnosť</h2><p>Vaše dáta sú chránené šifrovaním pri prenose (TLS) aj v pokoji. Prístup k databáze je obmedzený na úrovni riadkov (Row Level Security) — každý užívateľ vidí len svoje vlastné dáta.</p>
+<h2>9. Deti</h2><p>Aplikácia nie je určená pre osoby mladšie ako 16 rokov. Vedome nezbierame dáta od detí.</p>
+<h2>10. Zmeny</h2><p>O zmenách v zásadách vás budeme informovať prostredníctvom notifikácie v aplikácii. Pokračovanie v používaní aplikácie po zmene znamená súhlas s novými zásadami.</p>
+</div>
+<div id="cs" class="section" role="tabpanel" lang="cs">
+<h1>Zásady ochrany soukromí</h1>
+<p class="subtitle">Aplikace Anima — Poslední aktualizace: duben 2026</p>
+<div class="highlight"><p><strong>Anima není kněz a nemůže udělit žádné svátosti.</strong> Je to pomocník na cestě víry. Vaše data nikdy neprodáváme, nesdílíme s třetími stranami pro marketingové účely a nepoužíváme k trénování AI modelů.</p></div>
+<h2>1. Kdo jsme</h2><p>Anima je mobilní aplikace provozovaná jako nezávislý projekt. Kontaktní email: anima.app.support@gmail.com</p>
+<h2>2. Jaká data sbíráme</h2><ul><li><strong>Profilové údaje:</strong> jméno, jazyk, stav víry, vybrané ctnosti — zadáváte při registraci</li><li><strong>Konverzace:</strong> textové a hlasové zprávy s AI průvodcem — ukládáme pro kontinuitu rozhovorů</li><li><strong>AI paměť:</strong> sumarizace vašich konverzací — aby si AI pamatoval váš příběh</li><li><strong>Zpytování svědomí:</strong> poznámky z přípravy na zpověď — automaticky se mažou po 48 hodinách nebo ihned na vaši žádost</li><li><strong>Večerní examen:</strong> vaše denní reflexe</li><li><strong>Technické údaje:</strong> jazyk zařízení, časové pásmo</li></ul>
+<h2>3. Náboženská data (GDPR článek 9)</h2><div class="highlight"><p>Vaše náboženské přesvědčení a duchovní záznamy patří mezi <strong>zvláštní kategorie osobních údajů</strong> podle GDPR. Zpracováváme je výhradně na základě vašeho <strong>výslovného souhlasu</strong>, který udělujete při registraci. Souhlas můžete kdykoli odvolat smazáním účtu.</p></div>
+<h2>4. Jak data používáme</h2><ul><li>K poskytování personalizovaného duchovního doprovázení</li><li>Ke generování denních čtení a reflexí</li><li>Ke sledování vaší duchovní cesty (ctnosti, examen)</li><li><strong>NIKDY</strong> k trénování AI modelů</li><li><strong>NIKDY</strong> k reklamě nebo marketingu třetích stran</li><li><strong>NIKDY</strong> neprodáváme vaše data</li></ul>
+<h2>5. Služby třetích stran</h2><ul><li><strong>Supabase</strong> (databáze) — EU region, šifrované úložiště</li><li><strong>OpenRouter / Anthropic Claude</strong> (AI konverzace) — zprávy se zpracovávají k generování odpovědí, ne k trénování</li><li><strong>OpenAI Whisper</strong> (převod hlasu na text) — audio se zpracuje a nezachovává</li><li><strong>ElevenLabs</strong> (převod textu na hlas) — text se zpracuje a nezachovává</li><li><strong>Google / Apple</strong> (přihlášení) — pouze autentifikace</li><li><strong>RevenueCat</strong> (platby) — zpracování předplatného</li></ul>
+<h2>6. Uchovávání dat</h2><ul><li>Profil a konverzace: dokud máte aktivní účet</li><li>Poznámky ze zpovědi: maximálně 48 hodin, poté automaticky smazány</li><li>Po smazání účtu: všechna data se odstraní do 30 dnů včetně zálohovacích systémů</li></ul>
+<h2>7. Vaše práva (GDPR)</h2><p>Máte právo na:</p><ul><li><strong>Přístup</strong> — export všech vašich dat (JSON) přímo v aplikaci</li><li><strong>Opravu</strong> — úprava profilu v nastavení</li><li><strong>Výmaz</strong> — kompletní smazání účtu a všech dat v nastavení</li><li><strong>Přenositelnost</strong> — export dat ve formátu JSON</li><li><strong>Odvolání souhlasu</strong> — kdykoli smazáním účtu</li></ul>
+<h2>8. Bezpečnost</h2><p>Vaše data jsou chráněna šifrováním při přenosu (TLS) i v klidu. Přístup k databázi je omezen na úrovni řádků (Row Level Security) — každý uživatel vidí jen svá vlastní data.</p>
+<h2>9. Děti</h2><p>Aplikace není určena osobám mladším 16 let. Vědomě nesbíráme data od dětí.</p>
+<h2>10. Změny</h2><p>O změnách v zásadách vás budeme informovat prostřednictvím notifikace v aplikaci. Pokračování v používání aplikace po změně znamená souhlas s novými zásadami.</p>
+</div>
+<div id="pl" class="section" role="tabpanel" lang="pl">
+<h1>Polityka prywatności</h1>
+<p class="subtitle">Aplikacja Anima — Ostatnia aktualizacja: kwiecień 2026</p>
+<div class="highlight"><p><strong>Anima nie jest księdzem i nie może udzielać sakramentów.</strong> To pomocnik na drodze wiary. Nigdy nie sprzedajemy Twoich danych, nie udostępniamy ich stronom trzecim w celach marketingowych i nie wykorzystujemy do trenowania modeli AI.</p></div>
+<h2>1. Kim jesteśmy</h2><p>Anima to aplikacja mobilna prowadzona jako niezależny projekt. Email kontaktowy: anima.app.support@gmail.com</p>
+<h2>2. Jakie dane zbieramy</h2><ul><li><strong>Dane profilowe:</strong> imię, język, stan wiary, wybrane cnoty — podajesz podczas rejestracji</li><li><strong>Rozmowy:</strong> wiadomości tekstowe i głosowe z przewodnikiem AI — przechowujemy dla ciągłości rozmów</li><li><strong>Pamięć AI:</strong> podsumowanie Twoich rozmów — aby AI pamiętał Twoją historię</li><li><strong>Rachunek sumienia:</strong> notatki z przygotowania do spowiedzi — automatycznie usuwane po 48 godzinach lub natychmiast na Twoje życzenie</li><li><strong>Wieczorny rachunek:</strong> codzienne refleksje</li><li><strong>Dane techniczne:</strong> język urządzenia, strefa czasowa</li></ul>
+<h2>3. Dane religijne (RODO art. 9)</h2><div class="highlight"><p>Twoje przekonania religijne i zapisy duchowe należą do <strong>szczególnych kategorii danych osobowych</strong> według RODO. Przetwarzamy je wyłącznie na podstawie Twojej <strong>wyraźnej zgody</strong>, udzielonej podczas rejestracji. Zgodę możesz cofnąć w każdej chwili, usuwając konto.</p></div>
+<h2>4. Jak wykorzystujemy dane</h2><ul><li>Do zapewnienia spersonalizowanego towarzyszenia duchowego</li><li>Do generowania codziennych czytań i refleksji</li><li>Do śledzenia Twojej drogi duchowej (cnoty, rachunek)</li><li><strong>NIGDY</strong> do trenowania modeli AI</li><li><strong>NIGDY</strong> do reklamy lub marketingu stron trzecich</li><li><strong>NIGDY</strong> nie sprzedajemy Twoich danych</li></ul>
+<h2>5. Usługi zewnętrzne</h2><ul><li><strong>Supabase</strong> (baza danych) — region EU, szyfrowane przechowywanie</li><li><strong>OpenRouter / Anthropic Claude</strong> (rozmowy AI) — wiadomości przetwarzane do generowania odpowiedzi, nie do trenowania</li><li><strong>OpenAI Whisper</strong> (zamiana głosu na tekst) — audio przetwarzane i niezachowywane</li><li><strong>ElevenLabs</strong> (zamiana tekstu na głos) — tekst przetwarzany i niezachowywany</li><li><strong>Google / Apple</strong> (logowanie) — tylko uwierzytelnianie</li><li><strong>RevenueCat</strong> (płatności) — obsługa subskrypcji</li></ul>
+<h2>6. Przechowywanie danych</h2><ul><li>Profil i rozmowy: dopóki masz aktywne konto</li><li>Notatki ze spowiedzi: maksymalnie 48 godzin, potem automatycznie usuwane</li><li>Po usunięciu konta: wszystkie dane zostaną usunięte w ciągu 30 dni, w tym z systemów kopii zapasowych</li></ul>
+<h2>7. Twoje prawa (RODO)</h2><p>Masz prawo do:</p><ul><li><strong>Dostępu</strong> — eksport wszystkich danych (JSON) bezpośrednio w aplikacji</li><li><strong>Sprostowania</strong> — edycja profilu w ustawieniach</li><li><strong>Usunięcia</strong> — kompletne usunięcie konta i wszystkich danych w ustawieniach</li><li><strong>Przenoszenia</strong> — eksport danych w formacie JSON</li><li><strong>Cofnięcia zgody</strong> — w każdej chwili przez usunięcie konta</li></ul>
+<h2>8. Bezpieczeństwo</h2><p>Twoje dane są chronione szyfrowaniem podczas przesyłania (TLS) i w spoczynku. Dostęp do bazy danych jest ograniczony na poziomie wierszy (Row Level Security) — każdy użytkownik widzi tylko swoje dane.</p>
+<h2>9. Dzieci</h2><p>Aplikacja nie jest przeznaczona dla osób poniżej 16 roku życia. Świadomie nie zbieramy danych od dzieci.</p>
+<h2>10. Zmiany</h2><p>O zmianach w polityce poinformujemy Cię za pośrednictwem powiadomienia w aplikacji. Kontynuowanie korzystania z aplikacji po zmianie oznacza zgodę na nowe zasady.</p>
+</div>
+<div id="en" class="section" role="tabpanel" lang="en">
+<h1>Privacy Policy</h1>
+<p class="subtitle">Anima App — Last updated: April 2026</p>
+<div class="highlight"><p><strong>Anima is not a priest and cannot administer sacraments.</strong> It is a companion on your faith journey. We never sell your data, share it with third parties for marketing, or use it to train AI models.</p></div>
+<h2>1. Who we are</h2><p>Anima is a mobile application operated as an independent project. Contact: anima.app.support@gmail.com</p>
+<h2>2. Data we collect</h2><ul><li><strong>Profile data:</strong> name, language, faith status, chosen virtues — provided during registration</li><li><strong>Conversations:</strong> text and voice messages with AI companion — stored for conversation continuity</li><li><strong>AI memory:</strong> conversation summaries — so AI remembers your story</li><li><strong>Examination of conscience:</strong> confession preparation notes — automatically deleted after 48 hours or immediately upon request</li><li><strong>Evening examen:</strong> daily reflections</li><li><strong>Technical data:</strong> device language, timezone</li></ul>
+<h2>3. Religious data (GDPR Article 9)</h2><div class="highlight"><p>Your religious beliefs and spiritual records constitute a <strong>special category of personal data</strong> under GDPR. We process them solely based on your <strong>explicit consent</strong>, given during registration. You may withdraw consent at any time by deleting your account.</p></div>
+<h2>4. How we use data</h2><ul><li>To provide personalized spiritual guidance</li><li>To generate daily readings and reflections</li><li>To track your spiritual journey (virtues, examen)</li><li><strong>NEVER</strong> to train AI models</li><li><strong>NEVER</strong> for advertising or third-party marketing</li><li><strong>NEVER</strong> sold to anyone</li></ul>
+<h2>5. Third-party services</h2><ul><li><strong>Supabase</strong> (database) — EU region, encrypted storage</li><li><strong>OpenRouter / Anthropic Claude</strong> (AI conversation) — messages processed for generating responses, not for training</li><li><strong>OpenAI Whisper</strong> (speech to text) — audio processed and not retained</li><li><strong>ElevenLabs</strong> (text to speech) — text processed and not retained</li><li><strong>Google / Apple</strong> (authentication) — sign-in only</li><li><strong>RevenueCat</strong> (payments) — subscription management</li></ul>
+<h2>6. Data retention</h2><ul><li>Profile and conversations: while your account is active</li><li>Confession notes: maximum 48 hours, then automatically deleted</li><li>After account deletion: all data removed within 30 days including backup systems</li></ul>
+<h2>7. Your rights (GDPR)</h2><p>You have the right to:</p><ul><li><strong>Access</strong> — export all your data (JSON) directly in the app</li><li><strong>Rectification</strong> — edit your profile in settings</li><li><strong>Erasure</strong> — complete account and data deletion in settings</li><li><strong>Portability</strong> — data export in JSON format</li><li><strong>Withdraw consent</strong> — at any time by deleting your account</li></ul>
+<h2>8. Security</h2><p>Your data is protected by encryption in transit (TLS) and at rest. Database access is restricted at the row level (Row Level Security) — each user can only see their own data.</p>
+<h2>9. Children</h2><p>This app is not intended for persons under 16 years of age. We do not knowingly collect data from children.</p>
+<h2>10. Changes</h2><p>We will notify you of changes to this policy via an in-app notification. Continued use of the app after a change constitutes acceptance of the new policy.</p>
+</div>
+<div class="contact"><p>Kontakt / Contact: anima.app.support@gmail.com</p><p>© 2026 Anima</p></div>
+</div>
+<script>function showLang(l){document.querySelectorAll('.section').forEach(function(s){s.classList.remove('active')});document.getElementById(l).classList.add('active');document.querySelectorAll('.lang-switch a').forEach(function(a){a.classList.remove('active');a.setAttribute('aria-selected','false')});event.target.classList.add('active');event.target.setAttribute('aria-selected','true');document.documentElement.lang=l}</script>
+</body>
+</html>
